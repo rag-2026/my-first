@@ -1,1 +1,1 @@
-# hackerrank solution
+# hackerrank Solutions

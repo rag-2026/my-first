@@ -1,1 +1,1 @@
-# my-first
+# hackerrank solution
